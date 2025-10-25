@@ -1,5 +1,5 @@
 
-# AI-Powered Live Captioning Service — README
+# AI-Powered Live Captioning Service
 
 ## Overview
 
